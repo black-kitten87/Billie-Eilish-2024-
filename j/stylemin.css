@@ -1,0 +1,92 @@
+
+.header{
+    position: fixed;
+    background-color: rgba(32, 48, 73, 0.773);
+    padding: 1%;
+    border-radius: 0.25%;
+    text-align: center;
+    font-size: x-large;
+    color: rgba(147, 172, 194, 0.821);
+    font-family: 'Cooper';
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+    
+}
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+    min-width: 100%;
+    height: auto;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.t{
+    margin-top: 10;
+}
+
+.text2{
+ 
+        margin-top: -400px;
+        text-align: center; 
+        font-family: 'Cooper';
+        font-size: medium;
+        display: block;
+
+}
+
+.album{
+    margin-left: 310;
+    background-color: rgba(61, 83, 115, 0.773);
+    padding: 15px;
+    opacity: 100%;
+    border-radius: 25px;
+    display: block;
+}
+
+
+body{
+    background-color: rgb(33, 57, 81);
+}
+
+button{
+    
+    background-color: rgb(95, 126, 147);
+    margin-left: 500;
+    border: rgb(57, 91, 116);
+    border-radius: 5px;
+    margin-bottom: 5;
+    display: block;
+
+}
+
+.colorize {
+  color: rgb(147, 177, 198);
+}
+
+.video{
+font-size: xx-small;
+margin-top: -350;
+display: block;
+}
+
+.text{
+    text-align: center;
+    margin-top: -800;
+    font-family: 'scripts ';
+    display: block;
+}
+
+
+ 
+footer{
+    font-size: large;
+}
+
+
+
+
+
+
